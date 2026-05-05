@@ -1,0 +1,32 @@
+💡 Desafio: Lista de Compras Interativa
+
+Crie um pequeno programa que funcione como uma lista de compras no console ou no navegador.
+
+🎯 Objetivo
+
+Permitir que o usuário:
+
+Adicione itens à lista
+Veja todos os itens
+Remova itens
+🧩 Regras
+Use um array para armazenar os itens
+Use prompt() (no navegador) ou readline (no Node.js) para entrada de dados
+Use console.log() para mostrar informações
+O programa deve rodar em loop até o usuário decidir sair
+📋 Funcionalidades
+
+Mostre um menu assim:
+
+1 - Adicionar item
+2 - Listar itens
+3 - Remover item
+4 - Sair
+🛠️ Requisitos
+Ao adicionar: peça o nome do item e salve no array
+Ao listar: mostre todos os itens numerados
+Ao remover: peça o número do item e remova do array
+Se o usuário tentar remover algo inválido, mostre um erro
+⭐ Extra (se quiser se desafiar mais)
+Não permitir itens duplicados
+Salvar a lista no localStorage
